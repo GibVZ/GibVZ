@@ -36,8 +36,5 @@ I am a 3rd-year student at the **Landau School of Physics and Research (LPR)**, 
 ### 📫 How to reach me:
 - **Telegram:** [@gi_weather](https://t.me/gi_weather)
 - **Email:** [gibvz@yandex.ru](mailto:gibvz@yandex.ru)
-
+- **Kaggle:** [Vitek_iron](https://www.kaggle.com/vitekiron)
 ---
-
-### 📊 GitHub Stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=GibVZ&show_icons=true&theme=tokyonight)
